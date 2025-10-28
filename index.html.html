@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Festival Sertanejo: Só Moda Boa!</title>
+
+<!-- Fonte Poppins -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: hsl(353,76%,7%); /* fundo escuro */
+    color: hsl(40,60%,94%);
+}
+
+header {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.flyer-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.flyer-container img {
+    max-width: 90%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.somodaboa-text-section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 15px;
+    text-align: center;
+}
+
+.somodaboa-text-section p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+button, .somodaboa-btn {
+    background-color: hsl(4,53%,20%);
+    color: hsl(40,60%,94%);
+    border: none;
+    padding: 12px 32px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover, .somodaboa-btn:hover {
+    background-color: hsl(40,60%,94%);
+    color: hsl(353,76%,7%);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+footer {
+    background-color: hsl(4,53%,20%);
+    color: hsl(40,60%,94%);
+    text-align: center;
+    padding: 20px 10px;
+}
+
+footer a {
+    color: hsl(40,60%,94%);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+#form-success {
+    display: none;
+    margin-top: 10px;
+    font-weight: 700;
+    color: hsl(40,60%,94%);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Festival Sertanejo: Só Moda Boa!</h1>
+    <h2>É Sábado! A Quinta edição e o encerramento da temporada, com degustação de carnes, música sertaneja e grandes atrações te esperamos a partir das 18h!</h2>
+</header>
+
+<div class="flyer-container">
+    <img src="https://i.postimg.cc/C514Wm59/1ae72520-7321-47d5-a2d1-5eaa638960b3.jpg" alt="Flyer Só Moda Boa">
+</div>
+
+<div class="somodaboa-text-section">
+  <p>Entrando em nosso Grupo você está automaticamente na lista e irá receber mais informações!</p>
+  <a href="https://chat.whatsapp.com/EH6Rwwa81sZIJc5KXUzF?mode=wwt" target="_blank">
+      <button class="somodaboa-btn">Entrar no Grupo WhatsApp</button>
+  </a>
+</div>
+
+<div class="somodaboa-text-section">
+  <p>Caso prefira, envie para lista aqui seu Nome Completo e dos Amigos que irão te acompanhar nessa noite de modão!</p>
+  <form name="somodaboa" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return showMessage();">
+    <input type="hidden" name="form-name" value="somodaboa">
+    <input type="text" name="nome" placeholder="Nome Completo*" required>
+    <input type="text" name="cpf" placeholder="CPF*" required>
+    <input type="text" name="telefone" placeholder="Telefone*" required>
+    <input type="text" name="cidade" placeholder="Cidade*" required>
+    <button type="submit">Enviar nome para lista</button>
+  </form>
+  <div id="form-success">Nome confirmado na lista!</div>
+</div>
+
+<div class="somodaboa-text-section">
+    <h3>Te esperamos aqui!</h3>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.726921452808!2d-49.51346332552901!3d-28.960431081857624!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95222f957a7c55cb%3A0x1c30c41ccfbdc4eb!2sCervejaria%20e%20Bar%20Both%20Bier!5e1!3m2!1spt-BR!2sbr!4v1761668009752!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+<footer>
+    <p>Acesse nosso <a href="https://www.instagram.com/__somodaboa?igsh=em9oaW1yc3E5aWg=" target="_blank">Instagram</a></p>
+    <p style="margin-top: 10px; font-size: 0.9rem;">© 2025 Só Moda Boa — Produção Oficial</p>
+</footer>
+
+<script>
+function showMessage() {
+    // exibe mensagem de sucesso
+    document.getElementById('form-success').style.display = 'block';
+    // esconde mensagem depois de 5 segundos
+    setTimeout(function(){ document.getElementById('form-success').style.display='none'; }, 5000);
+    return true; // envia o formulário normalmente
+}
+</script>
+
+</body>
+</html>
+
+
